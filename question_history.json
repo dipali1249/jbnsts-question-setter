@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03",
- "last_set": 24,
+ "updated": "2026-12-04",
+ "last_set": 25,
  "max_repeats_allowed": 3,
  "note": "Fingerprints of every question used so far. A question may appear at most 3 times across sets.",
  "questions": [
@@ -10802,6 +10802,456 @@
    "count": 1,
    "sets": [
     24
+   ]
+  },
+  {
+   "fp": "the largest number that divides 245 and 1029, leaving a remainder of 5 in each case, is:",
+   "subject": "Mathematics",
+   "topic": "Real Numbers",
+   "board": "WBBSE",
+   "count": 1,
+   "sets": [
+    25
+   ]
+  },
+  {
+   "fp": "if p = 2³ × 3² × 5 and q = 2² × 3³, then hcf(p, q) is:",
+   "subject": "Mathematics",
+   "topic": "Real Numbers",
+   "board": "CBSE",
+   "count": 1,
+   "sets": [
+    25
+   ]
+  },
+  {
+   "fp": "one zero of the polynomial 2x² − 8x + k is three times the other. the value of k is:",
+   "subject": "Mathematics",
+   "topic": "Polynomials",
+   "board": "Maharashtra",
+   "count": 1,
+   "sets": [
+    25
+   ]
+  },
+  {
+   "fp": "the equation kx² − 2kx + 6 = 0 (k ≠ 0) has two equal roots. then k equals:",
+   "subject": "Mathematics",
+   "topic": "Quadratic Equations",
+   "board": "Karnataka",
+   "count": 1,
+   "sets": [
+    25
+   ]
+  },
+  {
+   "fp": "in an ap the 3rd term is 5 and the 7th term is 9. its 11th term is:",
+   "subject": "Mathematics",
+   "topic": "Arithmetic Progressions",
+   "board": "Tamil Nadu",
+   "count": 1,
+   "sets": [
+    25
+   ]
+  },
+  {
+   "fp": "the sum of the first 20 terms of the ap 7, 11, 15, … is:",
+   "subject": "Mathematics",
+   "topic": "Arithmetic Progressions",
+   "board": "UP",
+   "count": 1,
+   "sets": [
+    25
+   ]
+  },
+  {
+   "fp": "the point on the y-axis that is equidistant from (5, −2) and (−3, 2) is:",
+   "subject": "Mathematics",
+   "topic": "Coordinate Geometry",
+   "board": "ICSE",
+   "count": 1,
+   "sets": [
+    25
+   ]
+  },
+  {
+   "fp": "if sin θ + cos θ = √2 and 0° < θ < 90°, then θ equals:",
+   "subject": "Mathematics",
+   "topic": "Trigonometry",
+   "board": "ICSE",
+   "count": 1,
+   "sets": [
+    25
+   ]
+  },
+  {
+   "fp": "the value of tan 1° · tan 2° · tan 3° ⋯ tan 89° is:",
+   "subject": "Mathematics",
+   "topic": "Trigonometry",
+   "board": "WBBSE",
+   "count": 1,
+   "sets": [
+    25
+   ]
+  },
+  {
+   "fp": "the shadow of a tower on level ground is 20 m longer when the sun's altitude is 30° than when it is 60°. the height of the tower is:",
+   "subject": "Mathematics",
+   "topic": "Heights and Distances",
+   "board": "CBSE",
+   "count": 1,
+   "sets": [
+    25
+   ]
+  },
+  {
+   "fp": "two circles of radii 5 cm and 3 cm touch each other internally. the distance between their centres is:",
+   "subject": "Mathematics",
+   "topic": "Circles",
+   "board": "WBBSE",
+   "count": 1,
+   "sets": [
+    25
+   ]
+  },
+  {
+   "fp": "the median of the observations 12, 15, 11, 18, 14, 20, 13 is:",
+   "subject": "Mathematics",
+   "topic": "Statistics",
+   "board": "Maharashtra",
+   "count": 1,
+   "sets": [
+    25
+   ]
+  },
+  {
+   "fp": "two dice are thrown together. the probability that the sum of the two numbers is a prime number is:",
+   "subject": "Mathematics",
+   "topic": "Probability",
+   "board": "Karnataka",
+   "count": 1,
+   "sets": [
+    25
+   ]
+  },
+  {
+   "fp": "a cone and a cylinder have the same base radius and the same height. the ratio of the volume of the cone to that of the cylinder is:",
+   "subject": "Mathematics",
+   "topic": "Surface Areas and Volumes",
+   "board": "Tamil Nadu",
+   "count": 1,
+   "sets": [
+    25
+   ]
+  },
+  {
+   "fp": "in triangle abc, de is parallel to bc with d on ab and e on ac. if ad = 3 cm, db = 5 cm and ae = 4.5 cm, then ec is:",
+   "subject": "Mathematics",
+   "topic": "Similar Triangles",
+   "board": "ICSE",
+   "count": 1,
+   "sets": [
+    25
+   ]
+  },
+  {
+   "fp": "a 4 ω and a 6 ω resistor are joined in parallel across a 12 v battery. the current through the 4 ω resistor is:",
+   "subject": "Physical Science",
+   "topic": "Electricity",
+   "board": "CBSE",
+   "count": 1,
+   "sets": [
+    25
+   ]
+  },
+  {
+   "fp": "an electric heater of resistance 20 ω carries a current of 5 a for 2 minutes. the heat produced is:",
+   "subject": "Physical Science",
+   "topic": "Electricity",
+   "board": "WBBSE",
+   "count": 1,
+   "sets": [
+    25
+   ]
+  },
+  {
+   "fp": "a straight current-carrying conductor is placed in a uniform magnetic field. the force on it is maximum when the angle between the conductor and the field is:",
+   "subject": "Physical Science",
+   "topic": "Magnetic Effects of Current",
+   "board": "Maharashtra",
+   "count": 1,
+   "sets": [
+    25
+   ]
+  },
+  {
+   "fp": "an object is placed 12 cm in front of a concave mirror of focal length 8 cm. the image is formed:",
+   "subject": "Physical Science",
+   "topic": "Light - Reflection",
+   "board": "UP",
+   "count": 1,
+   "sets": [
+    25
+   ]
+  },
+  {
+   "fp": "the refractive index of glass is 1.5. the speed of light in glass is:",
+   "subject": "Physical Science",
+   "topic": "Light - Refraction",
+   "board": "Karnataka",
+   "count": 1,
+   "sets": [
+    25
+   ]
+  },
+  {
+   "fp": "the far point of a myopic person is 80 cm. the power of the corrective lens required is:",
+   "subject": "Physical Science",
+   "topic": "The Human Eye",
+   "board": "Tamil Nadu",
+   "count": 1,
+   "sets": [
+    25
+   ]
+  },
+  {
+   "fp": "a sonar pulse sent from a ship returns after 2.4 s. if the speed of sound in seawater is 1500 m/s, the depth of the sea is:",
+   "subject": "Physical Science",
+   "topic": "Sound",
+   "board": "CBSE",
+   "count": 1,
+   "sets": [
+    25
+   ]
+  },
+  {
+   "fp": "the weight of a body of mass 10 kg at a height equal to half the earth's radius above the surface is (g = 9.8 m/s²):",
+   "subject": "Physical Science",
+   "topic": "Gravitation",
+   "board": "WBBSE",
+   "count": 1,
+   "sets": [
+    25
+   ]
+  },
+  {
+   "fp": "the work required to stop a body of mass 2 kg moving with a speed of 5 m/s is:",
+   "subject": "Physical Science",
+   "topic": "Work and Energy",
+   "board": "Maharashtra",
+   "count": 1,
+   "sets": [
+    25
+   ]
+  },
+  {
+   "fp": "an element has atomic number 20. its position in the modern periodic table is:",
+   "subject": "Physical Science",
+   "topic": "Periodic Classification",
+   "board": "ICSE",
+   "count": 1,
+   "sets": [
+    25
+   ]
+  },
+  {
+   "fp": "which of the following compounds contains both ionic and covalent bonds",
+   "subject": "Physical Science",
+   "topic": "Chemical Bonding",
+   "board": "UP",
+   "count": 1,
+   "sets": [
+    25
+   ]
+  },
+  {
+   "fp": "a solution of a strong acid has ph 3. on diluting it 100 times with water, its ph becomes:",
+   "subject": "Physical Science",
+   "topic": "Acids, Bases and Salts",
+   "board": "Karnataka",
+   "count": 1,
+   "sets": [
+    25
+   ]
+  },
+  {
+   "fp": "galvanisation, used to protect iron from rusting, is the coating of iron with:",
+   "subject": "Physical Science",
+   "topic": "Metals and Non-metals",
+   "board": "Tamil Nadu",
+   "count": 1,
+   "sets": [
+    25
+   ]
+  },
+  {
+   "fp": "the number of structural isomers of butane (c₄h₁₀) is:",
+   "subject": "Physical Science",
+   "topic": "Carbon Compounds",
+   "board": "CBSE",
+   "count": 1,
+   "sets": [
+    25
+   ]
+  },
+  {
+   "fp": "in the reaction pb(no₃)₂ + 2ki → pbi₂ + 2kno₃, the yellow precipitate formed is:",
+   "subject": "Physical Science",
+   "topic": "Chemical Reactions",
+   "board": "WBBSE",
+   "count": 1,
+   "sets": [
+    25
+   ]
+  },
+  {
+   "fp": "in the human digestive system, the enzyme pepsin acts on:",
+   "subject": "Life Science",
+   "topic": "Life Processes - Nutrition",
+   "board": "WBBSE",
+   "count": 1,
+   "sets": [
+    25
+   ]
+  },
+  {
+   "fp": "the oxygen released during photosynthesis comes from:",
+   "subject": "Life Science",
+   "topic": "Life Processes - Photosynthesis",
+   "board": "CBSE",
+   "count": 1,
+   "sets": [
+    25
+   ]
+  },
+  {
+   "fp": "during heavy exercise, glucose in human muscle cells is converted into:",
+   "subject": "Life Science",
+   "topic": "Life Processes - Respiration",
+   "board": "Maharashtra",
+   "count": 1,
+   "sets": [
+    25
+   ]
+  },
+  {
+   "fp": "the main force that pulls water up to the top of tall trees is:",
+   "subject": "Life Science",
+   "topic": "Life Processes - Transport in Plants",
+   "board": "ICSE",
+   "count": 1,
+   "sets": [
+    25
+   ]
+  },
+  {
+   "fp": "the blood vessel that carries oxygenated blood from the lungs to the heart is the:",
+   "subject": "Life Science",
+   "topic": "Life Processes - Transportation",
+   "board": "Karnataka",
+   "count": 1,
+   "sets": [
+    25
+   ]
+  },
+  {
+   "fp": "the human kidneys filter about how much fluid each day to form urine",
+   "subject": "Life Science",
+   "topic": "Excretion",
+   "board": "Tamil Nadu",
+   "count": 1,
+   "sets": [
+    25
+   ]
+  },
+  {
+   "fp": "the part of the human brain that maintains posture and balance of the body is the:",
+   "subject": "Life Science",
+   "topic": "Control and Coordination",
+   "board": "UP",
+   "count": 1,
+   "sets": [
+    25
+   ]
+  },
+  {
+   "fp": "the hormone secreted in large amounts during fear or a sudden emergency is:",
+   "subject": "Life Science",
+   "topic": "Hormones",
+   "board": "CBSE",
+   "count": 1,
+   "sets": [
+    25
+   ]
+  },
+  {
+   "fp": "in human beings, fertilisation normally takes place in the:",
+   "subject": "Life Science",
+   "topic": "Reproduction",
+   "board": "WBBSE",
+   "count": 1,
+   "sets": [
+    25
+   ]
+  },
+  {
+   "fp": "a man of blood group ab marries a woman of blood group o. the possible blood groups of their children are:",
+   "subject": "Life Science",
+   "topic": "Heredity and Evolution",
+   "board": "ICSE",
+   "count": 1,
+   "sets": [
+    25
+   ]
+  },
+  {
+   "fp": "the number of chromosomes present in a normal human gamete is:",
+   "subject": "Life Science",
+   "topic": "Heredity and Evolution",
+   "board": "Karnataka",
+   "count": 1,
+   "sets": [
+    25
+   ]
+  },
+  {
+   "fp": "in the food chain grass → grasshopper → frog → snake, the frog is a:",
+   "subject": "Life Science",
+   "topic": "Our Environment",
+   "board": "Tamil Nadu",
+   "count": 1,
+   "sets": [
+    25
+   ]
+  },
+  {
+   "fp": "the chipko movement was launched mainly to:",
+   "subject": "Life Science",
+   "topic": "Management of Natural Resources",
+   "board": "Maharashtra",
+   "count": 1,
+   "sets": [
+    25
+   ]
+  },
+  {
+   "fp": "malaria in human beings is caused by:",
+   "subject": "Life Science",
+   "topic": "Human Health and Diseases",
+   "board": "UP",
+   "count": 1,
+   "sets": [
+    25
+   ]
+  },
+  {
+   "fp": "the cell organelle that is the main site of protein synthesis is the:",
+   "subject": "Life Science",
+   "topic": "Cell - Structure and Function",
+   "board": "CBSE",
+   "count": 1,
+   "sets": [
+    25
    ]
   }
  ]
