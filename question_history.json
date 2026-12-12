@@ -1,7 +1,458 @@
 {
-  "updated": "2026-12-12",
-  "last_set": 0,
-  "max_repeats_allowed": 3,
-  "note": "Fingerprints of every question used so far. A question may appear at most 3 times across sets. Reset on 2026-12-12: history cleared and all previous sets removed; next set to produce is 1.",
-  "questions": []
+ "updated": "2026-12-12",
+ "last_set": 1,
+ "max_repeats_allowed": 3,
+ "note": "Fingerprints of every question used so far. A question may appear at most 3 times across sets. Reset on 2026-12-12: history cleared and all previous sets removed; next set to produce is 1.",
+ "questions": [
+  {
+   "fp": "find the greatest number which divides 2053 and 967, leaving remainders 5 and 7 respectively:",
+   "subject": "Mathematics",
+   "topic": "Real Numbers",
+   "board": "CBSE",
+   "count": 1,
+   "sets": [
+    1
+   ]
+  },
+  {
+   "fp": "if α and β are the zeroes of x² - 5x + 3 = 0, then α/β + β/α equals:",
+   "subject": "Mathematics",
+   "topic": "Polynomials",
+   "board": "ICSE",
+   "count": 1,
+   "sets": [
+    1
+   ]
+  },
+  {
+   "fp": "for what value of k do the equations 2x + 3y = 7 and (k - 1)x + (k + 2)y = 3k have infinitely many solutions:",
+   "subject": "Mathematics",
+   "topic": "Pair of Linear Equations",
+   "board": "WBBSE",
+   "count": 1,
+   "sets": [
+    1
+   ]
+  },
+  {
+   "fp": "if the equation x² - 2(1 + 3m)x + 7(3 + 2m) = 0 has equal roots, then the sum of all possible values of m is:",
+   "subject": "Mathematics",
+   "topic": "Quadratic Equations",
+   "board": "CBSE",
+   "count": 1,
+   "sets": [
+    1
+   ]
+  },
+  {
+   "fp": "the sum of the first n terms of an a.p. is 3n² + 5n. its 25th term is:",
+   "subject": "Mathematics",
+   "topic": "Arithmetic Progressions",
+   "board": "UP",
+   "count": 1,
+   "sets": [
+    1
+   ]
+  },
+  {
+   "fp": "in an a.p. the p-th term is q and the q-th term is p. then its (p + q)-th term is:",
+   "subject": "Mathematics",
+   "topic": "Arithmetic Progressions",
+   "board": "Maharashtra",
+   "count": 1,
+   "sets": [
+    1
+   ]
+  },
+  {
+   "fp": "in △abc, de ∥ bc with ad : db = 3 : 5. if area(△ade) = 36 cm², the area of trapezium bdec is:",
+   "subject": "Mathematics",
+   "topic": "Similar Triangles",
+   "board": "ICSE",
+   "count": 1,
+   "sets": [
+    1
+   ]
+  },
+  {
+   "fp": "pa and pb are tangents from an external point p to a circle with centre o. if ∠apb = 60° and pa = 5 cm, then ab is:",
+   "subject": "Mathematics",
+   "topic": "Circles",
+   "board": "Tamil Nadu",
+   "count": 1,
+   "sets": [
+    1
+   ]
+  },
+  {
+   "fp": "if 3 tan θ = 4, then (3 sin θ - 2 cos θ)/(3 sin θ + 2 cos θ) equals:",
+   "subject": "Mathematics",
+   "topic": "Trigonometry",
+   "board": "WBBSE",
+   "count": 1,
+   "sets": [
+    1
+   ]
+  },
+  {
+   "fp": "the angle of elevation of the top of a tower is 30° at a. on moving 60 m towards the tower the elevation becomes 60°. the height of the tower is:",
+   "subject": "Mathematics",
+   "topic": "Heights and Distances",
+   "board": "CBSE",
+   "count": 1,
+   "sets": [
+    1
+   ]
+  },
+  {
+   "fp": "the mean of 20 observations is 18. the mean of the first 8 is 16 and of the last 7 is 20. the mean of the remaining 5 is:",
+   "subject": "Mathematics",
+   "topic": "Statistics",
+   "board": "Karnataka",
+   "count": 1,
+   "sets": [
+    1
+   ]
+  },
+  {
+   "fp": "a bag has 5 red, 4 black and 3 white balls. two balls are drawn at random without replacement. the probability that both are red is:",
+   "subject": "Mathematics",
+   "topic": "Probability",
+   "board": "UP",
+   "count": 1,
+   "sets": [
+    1
+   ]
+  },
+  {
+   "fp": "a sphere of radius 5 cm is dropped into a cylindrical vessel of radius 10 cm partly filled with water. the rise in the water level is:",
+   "subject": "Mathematics",
+   "topic": "Surface Areas and Volumes",
+   "board": "Maharashtra",
+   "count": 1,
+   "sets": [
+    1
+   ]
+  },
+  {
+   "fp": "the mid-point of the segment joining a(2a, 4) and b(-2, 2b) is (1, 2a + 1). then a + b is:",
+   "subject": "Mathematics",
+   "topic": "Coordinate Geometry",
+   "board": "Tamil Nadu",
+   "count": 1,
+   "sets": [
+    1
+   ]
+  },
+  {
+   "fp": "three numbers are in the ratio 2 : 3 : 4 and their h.c.f. is 12. their l.c.m. is:",
+   "subject": "Mathematics",
+   "topic": "Real Numbers",
+   "board": "ICSE",
+   "count": 1,
+   "sets": [
+    1
+   ]
+  },
+  {
+   "fp": "a wire of resistance 10 ω is stretched uniformly until its length is doubled. its new resistance is:",
+   "subject": "Physical Science",
+   "topic": "Electricity",
+   "board": "CBSE",
+   "count": 1,
+   "sets": [
+    1
+   ]
+  },
+  {
+   "fp": "resistors of 2 ω, 3 ω and 6 ω are joined in parallel. their equivalent resistance is:",
+   "subject": "Physical Science",
+   "topic": "Electricity",
+   "board": "Maharashtra",
+   "count": 1,
+   "sets": [
+    1
+   ]
+  },
+  {
+   "fp": "an electric iron marked 1000 w, 220 v is used on a 220 v supply. its resistance is:",
+   "subject": "Physical Science",
+   "topic": "Heating Effect of Current",
+   "board": "WBBSE",
+   "count": 1,
+   "sets": [
+    1
+   ]
+  },
+  {
+   "fp": "in the reaction mno₂ + 4hcl → mncl₂ + 2h₂o + cl₂, the substance oxidised is:",
+   "subject": "Physical Science",
+   "topic": "Chemical Reactions and Equations",
+   "board": "CBSE",
+   "count": 1,
+   "sets": [
+    1
+   ]
+  },
+  {
+   "fp": "a solution has ph 4. it is diluted 100 times. the ph of the diluted solution is:",
+   "subject": "Physical Science",
+   "topic": "Acids, Bases and Salts",
+   "board": "ICSE",
+   "count": 1,
+   "sets": [
+    1
+   ]
+  },
+  {
+   "fp": "the speed of light in a medium of refractive index 1.5 is:",
+   "subject": "Physical Science",
+   "topic": "Light",
+   "board": "CBSE",
+   "count": 1,
+   "sets": [
+    1
+   ]
+  },
+  {
+   "fp": "an object is placed 20 cm from a convex lens of focal length 15 cm. the image is formed 60 cm away and its magnification is:",
+   "subject": "Physical Science",
+   "topic": "Refraction through a Lens",
+   "board": "ICSE",
+   "count": 1,
+   "sets": [
+    1
+   ]
+  },
+  {
+   "fp": "a person's near point is 100 cm. the power of the lens needed to read a book held at 25 cm is:",
+   "subject": "Physical Science",
+   "topic": "The Human Eye",
+   "board": "UP",
+   "count": 1,
+   "sets": [
+    1
+   ]
+  },
+  {
+   "fp": "a concave mirror of focal length 10 cm forms a real image three times the size of the object. the object distance is:",
+   "subject": "Physical Science",
+   "topic": "Reflection of Light",
+   "board": "WBBSE",
+   "count": 1,
+   "sets": [
+    1
+   ]
+  },
+  {
+   "fp": "a ship sends an ultrasound pulse that returns after 0.8 s. if the speed of sound in sea water is 1500 m/s, the depth of the sea is:",
+   "subject": "Physical Science",
+   "topic": "Sound",
+   "board": "Tamil Nadu",
+   "count": 1,
+   "sets": [
+    1
+   ]
+  },
+  {
+   "fp": "the number of structural isomers of c₆h₁₄ is:",
+   "subject": "Physical Science",
+   "topic": "Carbon and its Compounds",
+   "board": "CBSE",
+   "count": 1,
+   "sets": [
+    1
+   ]
+  },
+  {
+   "fp": "an element has atomic number 17. its position in the periodic table is:",
+   "subject": "Physical Science",
+   "topic": "Periodic Classification",
+   "board": "Maharashtra",
+   "count": 1,
+   "sets": [
+    1
+   ]
+  },
+  {
+   "fp": "a 100 w bulb and a 60 w bulb, both rated 220 v, are connected in series across a 220 v supply. then:",
+   "subject": "Physical Science",
+   "topic": "Household Circuits",
+   "board": "ICSE",
+   "count": 1,
+   "sets": [
+    1
+   ]
+  },
+  {
+   "fp": "aluminium is more reactive than zinc, yet aluminium does not react with water at room temperature because:",
+   "subject": "Physical Science",
+   "topic": "Metals and Non-metals",
+   "board": "UP",
+   "count": 1,
+   "sets": [
+    1
+   ]
+  },
+  {
+   "fp": "a ball of mass 2 kg moving at 5 m/s rebounds from a wall with the same speed along the same line. the change in its momentum is:",
+   "subject": "Physical Science",
+   "topic": "Motion",
+   "board": "Karnataka",
+   "count": 1,
+   "sets": [
+    1
+   ]
+  },
+  {
+   "fp": "in photosynthesis, the oxygen released comes from:",
+   "subject": "Life Science",
+   "topic": "Life Processes: Nutrition",
+   "board": "CBSE",
+   "count": 1,
+   "sets": [
+    1
+   ]
+  },
+  {
+   "fp": "in human muscle cells during vigorous exercise, glucose is finally converted into:",
+   "subject": "Life Science",
+   "topic": "Respiration",
+   "board": "ICSE",
+   "count": 1,
+   "sets": [
+    1
+   ]
+  },
+  {
+   "fp": "in a monohybrid cross between pure tall (tt) and pure dwarf (tt) pea plants, 400 plants of the f₂ generation are raised. the number of dwarf plants is:",
+   "subject": "Life Science",
+   "topic": "Heredity",
+   "board": "CBSE",
+   "count": 1,
+   "sets": [
+    1
+   ]
+  },
+  {
+   "fp": "a man of blood group ab marries a woman of blood group o. the possible blood groups of their children are:",
+   "subject": "Life Science",
+   "topic": "Genetics",
+   "board": "ICSE",
+   "count": 1,
+   "sets": [
+    1
+   ]
+  },
+  {
+   "fp": "in human beings, the sex of the child is determined by:",
+   "subject": "Life Science",
+   "topic": "Heredity",
+   "board": "WBBSE",
+   "count": 1,
+   "sets": [
+    1
+   ]
+  },
+  {
+   "fp": "which of the following pairs of organs is homologous:",
+   "subject": "Life Science",
+   "topic": "Evolution",
+   "board": "WBBSE",
+   "count": 1,
+   "sets": [
+    1
+   ]
+  },
+  {
+   "fp": "in a food chain the producers capture 10,000 kj of energy. the energy available to the tertiary consumer is:",
+   "subject": "Life Science",
+   "topic": "Ecosystem",
+   "board": "Maharashtra",
+   "count": 1,
+   "sets": [
+    1
+   ]
+  },
+  {
+   "fp": "the increase in the concentration of a non-biodegradable pesticide along a food chain is called:",
+   "subject": "Life Science",
+   "topic": "Environment",
+   "board": "CBSE",
+   "count": 1,
+   "sets": [
+    1
+   ]
+  },
+  {
+   "fp": "in a 28-day menstrual cycle, ovulation normally occurs on about the:",
+   "subject": "Life Science",
+   "topic": "Reproduction",
+   "board": "UP",
+   "count": 1,
+   "sets": [
+    1
+   ]
+  },
+  {
+   "fp": "after double fertilisation in a flowering plant, the ploidy of the endosperm is:",
+   "subject": "Life Science",
+   "topic": "Reproduction in Plants",
+   "board": "CBSE",
+   "count": 1,
+   "sets": [
+    1
+   ]
+  },
+  {
+   "fp": "the correct sequence of events in a reflex action is:",
+   "subject": "Life Science",
+   "topic": "Control and Coordination",
+   "board": "Karnataka",
+   "count": 1,
+   "sets": [
+    1
+   ]
+  },
+  {
+   "fp": "insulin, which lowers blood glucose, is secreted by the:",
+   "subject": "Life Science",
+   "topic": "Hormones",
+   "board": "WBBSE",
+   "count": 1,
+   "sets": [
+    1
+   ]
+  },
+  {
+   "fp": "in a nephron, most of the glucose is reabsorbed in the:",
+   "subject": "Life Science",
+   "topic": "Excretion",
+   "board": "Tamil Nadu",
+   "count": 1,
+   "sets": [
+    1
+   ]
+  },
+  {
+   "fp": "water rises to the top of tall trees mainly because of:",
+   "subject": "Life Science",
+   "topic": "Transpiration",
+   "board": "ICSE",
+   "count": 1,
+   "sets": [
+    1
+   ]
+  },
+  {
+   "fp": "malaria is caused by plasmodium and is transmitted by:",
+   "subject": "Life Science",
+   "topic": "Health and Disease",
+   "board": "CBSE",
+   "count": 1,
+   "sets": [
+    1
+   ]
+  }
+ ]
 }
