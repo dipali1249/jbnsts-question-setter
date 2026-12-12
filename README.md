@@ -22,6 +22,9 @@ is ready and waits; a paper is produced only when the user explicitly says **"go
   this file and filling in `__SET_NO__` and `__QUESTIONS_JSON__` only. See
   `template/README.md` for the question schema and usage.
 - `sets/JBNSTS_Practice_Exam_Class_X_Set_<N>.html` — the generated exam papers.
+- `reference/JBNSTS_Model_Question_2026.pdf` — the official JBNSTS model question paper
+  (Junior Talent Search Test 2026): bilingual MCQs with the marking scheme and instructions
+  on page 1. Style and difficulty reference only — never copy its questions into a set.
 - `question_history.json` — fingerprints of every question used so far, with a count.
   A question may appear **at most 3 times** across all sets.
 
