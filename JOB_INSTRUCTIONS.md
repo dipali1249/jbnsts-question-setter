@@ -17,7 +17,8 @@ GitHub — owner `dipali1249`, repo `jbnsts-question-setter`, branch `main`. Rea
 ## STEP 1 — READ STATE
 
 - Read `question_history.json` (fingerprints of every question used so far, with counts; a
-  question may appear **at most 3 times** across all sets).
+  question may appear **at most 3 times** across all sets). A fingerprint is the English stem,
+  lowercased with whitespace collapsed — keep that rule when adding new entries.
 - Read the **permanent template** `template/JBNSTS_Exam_Template.html` — use this, never a
   set file, as the format.
 - List `sets/` to find the highest existing N. **Today's Set number = highest N + 1** (or 1
@@ -56,7 +57,10 @@ confirmed, rewrite or replace that question — never ship an unverified answer.
    `__SET_NO__` and `__QUESTIONS_JSON__`.
 2. Commit to the repo: `sets/JBNSTS_Practice_Exam_Class_X_Set_<N>.html` and the updated
    `question_history.json` (new fingerprints added, counts incremented, `last_set` updated).
-3. Save the paper to `/scratch/output/JBNSTS_Practice_Exam_Class_X_Set_<N>.html` so it is
+3. Rebuild the revision interface so it includes the new set:
+   `python3 tools/build_revision.py` (it rewrites `revision.html` from `sets/`). Commit the
+   rebuilt `revision.html` with the set.
+4. Save the paper to `/scratch/output/JBNSTS_Practice_Exam_Class_X_Set_<N>.html` so it is
    delivered to the user.
-4. Give a short chat summary: set number, boards covered, questions per subject, and
+5. Give a short chat summary: set number, boards covered, questions per subject, and
    confirmation that every answer was cross-checked.

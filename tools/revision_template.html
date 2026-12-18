@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JBNSTS Question Bank — Revision</title>
+<style>
+  :root{
+    --bg:#f4f6f9; --card:#ffffff; --ink:#14181f; --muted:#5d6b7f; --line:#e2e7ee;
+    --accent:#1f5fd0; --ok:#1a7f4b; --warn:#b45309; --bad:#b3261e;
+    --math:#1f5fd0; --phys:#0d7a6f; --life:#8a4b9c;
+    --radius:14px; --shadow:0 1px 2px rgba(16,24,40,.06),0 4px 14px rgba(16,24,40,.06);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--bg); color:var(--ink);
+    font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans Bengali","Hind Siliguri","Nirmala UI",Arial,sans-serif;
+    -webkit-text-size-adjust:100%;
+  }
+  .wrap{max-width:940px;margin:0 auto;padding:0 16px}
+  header.top{background:linear-gradient(180deg,#12203a,#1b2f52);color:#fff;padding:22px 0 18px}
+  header.top h1{margin:0;font-size:21px;letter-spacing:.2px}
+  header.top h1 span{font-weight:400;opacity:.75;font-size:16px}
+  header.top .sub{margin:6px 0 0;font-size:13.5px;opacity:.82}
+  .stats{display:flex;gap:14px;flex-wrap:wrap;margin-top:12px;font-size:13px}
+  .stats b{font-size:15px}
+  .stats .k{color:#9fe3bd}.stats .n{color:#ffcf9b}.stats .u{color:#c9d6ea}
+
+  /* toolbar */
+  .toolbar{position:sticky;top:0;z-index:20;background:rgba(244,246,249,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+  .toolbar .wrap{padding-top:10px;padding-bottom:10px;display:flex;flex-direction:column;gap:8px}
+  .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+  .chips{display:flex;gap:6px;flex-wrap:wrap}
+  .chip{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:6px 12px;font-size:13.5px;cursor:pointer;font-family:inherit}
+  .chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+  .chip small{opacity:.7;margin-left:5px;font-size:11.5px}
+  input[type=search],select{font-family:inherit;font-size:13.5px;padding:7px 9px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);min-width:0}
+  input[type=search]{flex:1 1 190px}
+  select{flex:0 1 auto;max-width:46vw}
+  .seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}
+  .seg button{font-family:inherit;font-size:13px;padding:7px 11px;border:0;background:transparent;cursor:pointer;color:var(--muted)}
+  .seg button[aria-pressed="true"]{background:#e8effb;color:var(--accent);font-weight:600}
+  .spacer{flex:1 1 auto}
+  .ghost{border:1px solid var(--line);background:#fff;border-radius:10px;padding:7px 11px;font-size:13px;cursor:pointer;font-family:inherit;color:var(--ink)}
+  .ghost:hover{border-color:#c4cfdd}
+
+  /* progress */
+  .pbar{height:6px;background:#e4e9f1;border-radius:99px;overflow:hidden;margin-top:2px}
+  .pbar>i{display:block;height:100%;background:linear-gradient(90deg,#1a7f4b,#3fae72);width:0}
+  .pnote{font-size:12px;color:var(--muted);margin-top:4px}
+
+  main{padding:16px 0 90px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:16px}
+  .meta{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+  .pill{font-size:11.5px;padding:3px 9px;border-radius:999px;background:#eef2f8;color:#3a4a63;border:1px solid #e3e9f2}
+  .pill.subj{color:#fff;border:0}
+  .pill.s-Mathematics{background:var(--math)}
+  .pill.s-Physical{background:var(--phys)}
+  .pill.s-Life{background:var(--life)}
+  .q{margin:0 0 10px;font-size:17px;line-height:1.6}
+  .q.bn{font-size:17.5px}
+  .q.en{color:#33415a;font-size:15.5px}
+  ol.opts{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+  ol.opts li{display:flex;gap:9px;align-items:flex-start;border:1px solid var(--line);border-radius:11px;padding:9px 11px;background:#fbfcfe;font-size:15px}
+  ol.opts li .ltr{font-weight:700;color:var(--muted);min-width:16px}
+  ol.opts li.correct{background:#e9f7ef;border-color:#9fd8b6}
+  ol.opts li.correct .ltr{color:var(--ok)}
+  .opt-bn{display:block}
+  .opt-en{display:block;font-size:13.5px;color:#5a6982}
+  .ans{border:1px solid #cfe9da;background:#f2fbf6;border-radius:12px;padding:11px 13px;margin-top:12px;font-size:14.5px}
+  .ans .lbl{font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ok);font-weight:700}
+  .exp{margin-top:6px;color:#2c3a4f;font-size:14px}
+  .actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;align-items:center}
+  .btn{font-family:inherit;font-size:14px;padding:9px 15px;border-radius:11px;border:1px solid var(--line);background:#fff;cursor:pointer;color:var(--ink)}
+  .btn.primary{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
+  .btn.known[aria-pressed="true"]{background:#e9f7ef;border-color:#9fd8b6;color:var(--ok);font-weight:600}
+  .btn.work[aria-pressed="true"]{background:#fdf3e7;border-color:#eccb9a;color:var(--warn);font-weight:600}
+  .counter{font-size:13px;color:var(--muted);margin-left:auto;font-variant-numeric:tabular-nums}
+  .empty{text-align:center;color:var(--muted);padding:40px 10px}
+
+  /* list mode */
+  .lcard{background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);padding:14px;margin-bottom:10px}
+  .lcard .q{font-size:16px}
+  .lcard details{margin-top:8px}
+  .lcard summary{cursor:pointer;font-size:13.5px;color:var(--accent);font-weight:600;list-style:none}
+  .lcard summary::-webkit-details-marker{display:none}
+  .lcard summary:before{content:"▸ ";display:inline-block;transition:transform .15s}
+  .lcard details[open] summary:before{content:"▾ "}
+  .more{display:block;margin:6px auto 0;font-family:inherit}
+  footer.foot{border-top:1px solid var(--line);background:#fff;padding:12px 0;font-size:12px;color:var(--muted)}
+  footer.foot .wrap{display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between}
+  body.lang-bn .en{display:none}
+  body.lang-en .bn{display:none}
+  #filterToggle{display:none}
+  @media (max-width:560px){
+    #filterToggle{display:inline-block}
+    .filters{display:none}
+    .filters.open{display:flex}
+    .q,.q.bn{font-size:16px}
+    select{max-width:100%;flex:1 1 45%}
+    header.top h1{font-size:19px}
+  }
+</style>
+</head>
+<body class="lang-both">
+
+<header class="top">
+  <div class="wrap">
+    <h1>JBNSTS প্রশ্নভান্ডার <span>· Question Bank</span></h1>
+    <p class="sub">Class 10 · JBNSTS Junior Talent Search · Mathematics, Physical Science, Life Science</p>
+    <div class="stats">
+      <span><b id="stTotal">0</b> questions</span>
+      <span class="k">✓ <b id="stKnown">0</b> known</span>
+      <span class="n">◆ <b id="stWork">0</b> needs work</span>
+      <span class="u">• <b id="stUnseen">0</b> unseen</span>
+    </div>
+  </div>
+</header>
+
+<div class="toolbar">
+  <div class="wrap">
+    <div class="row">
+      <div class="chips" id="chips"></div>
+      <span class="spacer"></span>
+      <div class="seg" id="modeSeg" role="group" aria-label="View">
+        <button data-mode="practice" aria-pressed="true">Practice</button>
+        <button data-mode="list" aria-pressed="false">List</button>
+      </div>
+    </div>
+    <button class="ghost" id="filterToggle" aria-expanded="false" aria-controls="filtersRow">Filters ▾</button>
+    <div class="row filters" id="filtersRow">
+      <input type="search" id="search" placeholder="Search questions / প্রশ্ন খুঁজুন…" aria-label="Search questions">
+      <select id="board" aria-label="Board"></select>
+      <select id="topic" aria-label="Topic"></select>
+      <select id="setSel" aria-label="Set"></select>
+      <select id="status" aria-label="Status">
+        <option value="all">All questions</option>
+        <option value="unseen">Unseen</option>
+        <option value="work">Needs work</option>
+        <option value="known">Known</option>
+      </select>
+      <div class="seg" id="langSeg" role="group" aria-label="Language">
+        <button data-lang="both" aria-pressed="true">বাং+EN</button>
+        <button data-lang="bn" aria-pressed="false">বাং</button>
+        <button data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="ghost" id="shuffle" title="Shuffle the current selection">Shuffle</button>
+      <button class="ghost" id="reset" title="Clear your known / needs-work marks">Reset</button>
+    </div>
+    <div>
+      <div class="pbar"><i id="pfill"></i></div>
+      <div class="pnote" id="pnote">—</div>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+  <section id="practiceView"></section>
+  <section id="listView" hidden></section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>JBNSTS Question Bank · build __BUILD__</span>
+    <span id="footCount"></span>
+  </div>
+</footer>
+
+<script id="data" type="application/json">__DATA__</script>
+<script>
+(function(){
+  "use strict";
+  var DATA = JSON.parse(document.getElementById('data').textContent);
+  var KEY = 'jbnsts-revise-v1';
+  var MARKS = load();
+  var state = {subject:'all', q:'', board:'all', topic:'all', set:'all', status:'all',
+               lang:'both', mode:'practice', order:null, pos:0, revealed:false, listLimit:60};
+
+  function load(){ try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch(e){ return {}; } }
+  function save(){ try { localStorage.setItem(KEY, JSON.stringify(MARKS)); } catch(e){} }
+  function mark(q, v){ if(!v){ delete MARKS[q.id]; } else { MARKS[q.id] = v; } save(); }
+
+  var $ = function(id){ return document.getElementById(id); };
+  function el(tag, cls, txt){ var n=document.createElement(tag); if(cls) n.className=cls; if(txt!=null) n.textContent=txt; return n; }
+  function esc(s){ return String(s); }
+
+  var subjClass = {'Mathematics':'s-Mathematics','Physical Science':'s-Physical','Life Science':'s-Life'};
+
+  // ---------- filters ----------
+  function matches(q){
+    if(state.subject !== 'all' && q.s !== state.subject) return false;
+    if(state.board !== 'all' && q.b !== state.board) return false;
+    if(state.topic !== 'all' && q.t !== state.topic) return false;
+    if(state.set !== 'all' && String(q.n) !== state.set) return false;
+    if(state.status !== 'all'){
+      var m = MARKS[q.id];
+      if(state.status === 'unseen' && m) return false;
+      if(state.status === 'known' && m !== 'k') return false;
+      if(state.status === 'work' && m !== 'n') return false;
+    }
+    if(state.q){
+      var s = state.q.toLowerCase();
+      var hay = (q.qb + ' ' + q.qe + ' ' + q.t + ' ' + q.b + ' ' + q.o.map(function(o){return o[0]+' '+o[1];}).join(' ')).toLowerCase();
+      if(hay.indexOf(s) === -1) return false;
+    }
+    return true;
+  }
+  function filtered(){ return DATA.filter(matches); }
+  function current(){ return state.order || filtered(); }
+
+  // ---------- toolbar ----------
+  function buildChips(){
+    var host = $('chips'); host.innerHTML='';
+    var counts = {}, total = DATA.length;
+    DATA.forEach(function(q){ counts[q.s] = (counts[q.s]||0)+1; });
+    [['all','All subjects',total]].concat(Object.keys(counts).map(function(k){ return [k,k,counts[k]]; }))
+      .forEach(function(row){
+        var b = el('button','chip'); b.type='button';
+        b.innerHTML = esc(row[1]) + '<small>' + row[2] + '</small>';
+        b.setAttribute('aria-pressed', String(state.subject === row[0]));
+        b.onclick = function(){ state.subject = row[0]; state.topic='all'; state.pos=0; state.revealed=false; state.listLimit=60; buildChips(); buildTopics(); refreshList(); };
+        host.appendChild(b);
+      });
+  }
+  function fillSelect(sel, label, values, cur){
+    sel.innerHTML='';
+    var o = el('option', null, label); o.value='all'; sel.appendChild(o);
+    values.forEach(function(v){ var op = el('option', null, v); op.value = v; sel.appendChild(op); });
+    sel.value = cur;
+  }
+  function buildBoards(){
+    var boards = Array.from(new Set(DATA.map(function(q){return q.b;}))).sort();
+    fillSelect($('board'), 'All boards', boards, state.board);
+  }
+  function buildTopics(){
+    var pool = DATA.filter(function(q){ return state.subject==='all' || q.s===state.subject; });
+    var topics = Array.from(new Set(pool.map(function(q){return q.t;}))).sort();
+    fillSelect($('topic'), 'All topics', topics, state.topic);
+  }
+  function buildSets(){
+    var sets = Array.from(new Set(DATA.map(function(q){return q.n;}))).sort(function(a,b){return a-b;});
+    fillSelect($('setSel'), 'All sets', sets.map(String), state.set);
+  }
+
+  // ---------- stats ----------
+  function stats(){
+    var known=0, work=0, unseen=0;
+    DATA.forEach(function(q){ var m=MARKS[q.id]; if(m==='k') known++; else if(m==='n') work++; else unseen++; });
+    $('stTotal').textContent = DATA.length;
+    $('stKnown').textContent = known;
+    $('stWork').textContent = work;
+    $('stUnseen').textContent = unseen;
+  }
+  function progress(list){
+    var known = list.filter(function(q){ return MARKS[q.id]==='k'; }).length;
+    var raw = list.length ? known*100/list.length : 0;
+    var pct = raw > 0 && raw < 10 ? raw.toFixed(1) : Math.round(raw);
+    $('pfill').style.width = raw + '%';
+    $('pnote').textContent = list.length
+      ? known + ' of ' + list.length + ' in this selection known (' + pct + '%)'
+      : 'No question matches these filters';
+    $('footCount').textContent = list.length + ' shown of ' + DATA.length;
+  }
+
+  // ---------- render ----------
+  function render(){
+    var list = current();
+    stats(); progress(list);
+    if(state.mode === 'practice') renderPractice(list); else renderList(list);
+  }
+  function refreshList(){
+    state.order = null;
+    if(state.pos >= current().length) state.pos = 0;
+    state.revealed = false;
+    render();
+  }
+
+  function cardHead(q){
+    var m = el('div','meta');
+    var s = el('span','pill subj ' + (subjClass[q.s]||''), q.s); m.appendChild(s);
+    m.appendChild(el('span','pill', q.t));
+    m.appendChild(el('span','pill', q.b));
+    m.appendChild(el('span','pill', 'Set ' + q.n + ' · Q' + q.k));
+    var st = MARKS[q.id];
+    if(st === 'k') m.appendChild(el('span','pill','✓ known'));
+    if(st === 'n') m.appendChild(el('span','pill','◆ needs work'));
+    return m;
+  }
+
+  function optionRow(q, i, showCorrect){
+    var li = el('li');
+    if(showCorrect && i === q.a) li.className = 'correct';
+    li.appendChild(el('span','ltr','ABCD'[i]));
+    var box = el('span');
+    var bn = el('span','opt-bn bn', q.o[i][0]); box.appendChild(bn);
+    if(q.o[i][1] && q.o[i][1] !== q.o[i][0]){ box.appendChild(el('span','opt-en en', q.o[i][1])); }
+    li.appendChild(box);
+    return li;
+  }
+
+  function renderPractice(list){
+    var host = $('practiceView'); host.innerHTML='';
+    if(!list.length){ host.appendChild(el('div','empty','No question matches these filters.')); return; }
+    if(state.pos >= list.length) state.pos = 0;
+    var q = list[state.pos];
+    var card = el('div','card');
+    card.appendChild(cardHead(q));
+    card.appendChild(el('p','q bn', q.qb));
+    card.appendChild(el('p','q en', q.qe));
+    var ol = el('ol','opts');
+    for(var i=0;i<4;i++) ol.appendChild(optionRow(q, i, state.revealed));
+    card.appendChild(ol);
+
+    if(state.revealed){
+      var ans = el('div','ans');
+      ans.appendChild(el('div','lbl','Answer ' + 'ABCD'[q.a]));
+      ans.appendChild(el('div', null, q.o[q.a][0]));
+      if(q.o[q.a][1] && q.o[q.a][1] !== q.o[q.a][0]) ans.appendChild(el('div','opt-en en', q.o[q.a][1]));
+      if(q.eb) ans.appendChild(el('div','exp bn', q.eb));
+      if(q.ee) ans.appendChild(el('div','exp en', q.ee));
+      card.appendChild(ans);
+    }
+
+    var acts = el('div','actions');
+    var prev = el('button','btn','← Prev'); prev.onclick = function(){ go(-1); };
+    var next = el('button','btn','Next →'); next.onclick = function(){ go(1); };
+    var rev = el('button','btn primary', state.revealed ? 'Hide answer' : 'Show answer');
+    rev.onclick = function(){ state.revealed = !state.revealed; render(); };
+    var kn = el('button','btn known','✓ Known'); kn.setAttribute('aria-pressed', String(MARKS[q.id]==='k'));
+    kn.onclick = function(){ mark(q, MARKS[q.id]==='k' ? null : 'k'); render(); };
+    var wk = el('button','btn work','◆ Needs work'); wk.setAttribute('aria-pressed', String(MARKS[q.id]==='n'));
+    wk.onclick = function(){ mark(q, MARKS[q.id]==='n' ? null : 'n'); render(); };
+    acts.appendChild(prev); acts.appendChild(rev); acts.appendChild(kn); acts.appendChild(wk); acts.appendChild(next);
+    var c = el('span','counter',(state.pos+1)+' / '+list.length); acts.appendChild(c);
+    card.appendChild(acts);
+    host.appendChild(card);
+  }
+
+  function renderList(list){
+    var host = $('listView'); host.innerHTML='';
+    if(!list.length){ host.appendChild(el('div','empty','No question matches these filters.')); return; }
+    var slice = list.slice(0, state.listLimit);
+    var frag = document.createDocumentFragment();
+    slice.forEach(function(q){
+      var c = el('div','lcard');
+      c.appendChild(cardHead(q));
+      c.appendChild(el('p','q bn', q.qb));
+      c.appendChild(el('p','q en', q.qe));
+      var ol = el('ol','opts');
+      for(var i=0;i<4;i++) ol.appendChild(optionRow(q, i, false));
+      c.appendChild(ol);
+      var d = el('details');
+      d.appendChild(el('summary', null, 'Answer & explanation'));
+      var ans = el('div','ans');
+      ans.appendChild(el('div','lbl','Answer ' + 'ABCD'[q.a]));
+      ans.appendChild(el('div', null, q.o[q.a][0]));
+      if(q.eb) ans.appendChild(el('div','exp bn', q.eb));
+      if(q.ee) ans.appendChild(el('div','exp en', q.ee));
+      d.appendChild(ans);
+      c.appendChild(d);
+      var acts = el('div','actions');
+      var kn = el('button','btn known','✓ Known'); kn.setAttribute('aria-pressed', String(MARKS[q.id]==='k'));
+      kn.onclick = function(){ mark(q, MARKS[q.id]==='k' ? null : 'k'); render(); };
+      var wk = el('button','btn work','◆ Needs work'); wk.setAttribute('aria-pressed', String(MARKS[q.id]==='n'));
+      wk.onclick = function(){ mark(q, MARKS[q.id]==='n' ? null : 'n'); render(); };
+      acts.appendChild(kn); acts.appendChild(wk);
+      c.appendChild(acts);
+      frag.appendChild(c);
+    });
+    host.appendChild(frag);
+    if(list.length > slice.length){
+      var more = el('button','btn more','Load ' + Math.min(60, list.length - slice.length) + ' more (' + (list.length - slice.length) + ' left)');
+      more.onclick = function(){ state.listLimit += 60; renderList(list); };
+      host.appendChild(more);
+    }
+  }
+
+  function go(d){
+    var list = current();
+    if(!list.length) return;
+    state.pos = (state.pos + d + list.length) % list.length;
+    state.revealed = false;
+    render();
+    window.scrollTo({top:0, behavior:'smooth'});
+  }
+
+  // ---------- events ----------
+  $('filterToggle').onclick = function(){
+    var row = $('filtersRow'), open = row.classList.toggle('open');
+    this.setAttribute('aria-expanded', String(open));
+    this.textContent = open ? 'Filters ▴' : 'Filters ▾';
+  };
+  $('search').addEventListener('input', function(e){ state.q = e.target.value.trim(); state.pos=0; state.listLimit=60; refreshList(); });
+  $('board').addEventListener('change', function(e){ state.board = e.target.value; state.pos=0; refreshList(); });
+  $('topic').addEventListener('change', function(e){ state.topic = e.target.value; state.pos=0; refreshList(); });
+  $('setSel').addEventListener('change', function(e){ state.set = e.target.value; state.pos=0; refreshList(); });
+  $('status').addEventListener('change', function(e){ state.status = e.target.value; state.pos=0; refreshList(); });
+
+  Array.prototype.forEach.call(document.querySelectorAll('#modeSeg button'), function(b){
+    b.onclick = function(){
+      state.mode = b.dataset.mode; state.listLimit = 60;
+      Array.prototype.forEach.call(document.querySelectorAll('#modeSeg button'), function(x){ x.setAttribute('aria-pressed', String(x===b)); });
+      $('practiceView').hidden = state.mode !== 'practice';
+      $('listView').hidden = state.mode !== 'list';
+      render();
+    };
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('#langSeg button'), function(b){
+    b.onclick = function(){
+      state.lang = b.dataset.lang;
+      document.body.className = 'lang-' + state.lang;
+      Array.prototype.forEach.call(document.querySelectorAll('#langSeg button'), function(x){ x.setAttribute('aria-pressed', String(x===b)); });
+    };
+  });
+  $('shuffle').onclick = function(){
+    var a = current().slice();
+    for(var i=a.length-1;i>0;i--){ var j = Math.floor(Math.random()*(i+1)); var t=a[i]; a[i]=a[j]; a[j]=t; }
+    state.order = a; state.pos = 0; state.revealed = false;
+    if(state.mode === 'list'){ state.listLimit = 60; }
+    render();
+  };
+  $('reset').onclick = function(){
+    if(!confirm('Clear every known / needs-work mark? This cannot be undone.')) return;
+    MARKS = {}; save(); render();
+  };
+  document.addEventListener('keydown', function(e){
+    if(e.target.tagName === 'INPUT' || e.target.tagName === 'SELECT') return;
+    if(state.mode !== 'practice') return;
+    if(e.key === ' '){ e.preventDefault(); state.revealed = !state.revealed; render(); }
+    else if(e.key === 'ArrowRight'){ go(1); }
+    else if(e.key === 'ArrowLeft'){ go(-1); }
+    else if(e.key === 'k' || e.key === 'K'){ var q=current()[state.pos]; if(q){ mark(q, MARKS[q.id]==='k'?null:'k'); render(); } }
+    else if(e.key === 'n' || e.key === 'N'){ var q2=current()[state.pos]; if(q2){ mark(q2, MARKS[q2.id]==='n'?null:'n'); render(); } }
+  });
+
+  // ---------- init ----------
+  buildChips(); buildBoards(); buildTopics(); buildSets();
+  render();
+})();
+</script>
+</body>
+</html>

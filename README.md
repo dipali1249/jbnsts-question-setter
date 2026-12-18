@@ -27,6 +27,20 @@ is ready and waits; a paper is produced only when the user explicitly says **"go
   on page 1. Style and difficulty reference only — never copy its questions into a set.
 - `question_history.json` — fingerprints of every question used so far, with a count.
   A question may appear **at most 3 times** across all sets.
+- `revision.html` — **the unified revision interface.** One self-contained page holding every
+  question from every set (bilingual, with answer and explanation): filter by subject, topic,
+  board, set or status, search, practise one card at a time or read the whole list, and mark
+  questions *known* / *needs work* (saved in the browser). Works offline — open the file
+  directly or serve it from GitHub Pages.
+- `tools/revision_template.html` — the UI source for `revision.html`.
+- `tools/build_revision.py` — rebuilds `revision.html` from `sets/`. Run it after adding a set:
+  `python3 tools/build_revision.py`. Never hand-edit `revision.html`.
+- `archive/` — the pre-reset `question_history.json` (2026-12-12), kept for audit only.
+
+## Current state (2026-12-18)
+
+31 sets, 1395 questions (465 Mathematics, 465 Physical Science, 465 Life Science at last
+count), 1392 unique fingerprints, 3 questions used twice. **Next set to produce = 32.**
 
 ## How the job uses this repo
 
