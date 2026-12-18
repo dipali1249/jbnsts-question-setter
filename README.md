@@ -27,11 +27,12 @@ is ready and waits; a paper is produced only when the user explicitly says **"go
   on page 1. Style and difficulty reference only — never copy its questions into a set.
 - `question_history.json` — fingerprints of every question used so far, with a count.
   A question may appear **at most 3 times** across all sets.
-- `revision.html` — **the unified revision interface.** One self-contained page holding every
-  question from every set (bilingual, with answer and explanation): filter by subject, topic,
-  board, set or status, search, practise one card at a time or read the whole list, and mark
-  questions *known* / *needs work* (saved in the browser). Works offline — open the file
-  directly or serve it from GitHub Pages.
+- `revision.html` — **the revision test.** A timed test drawn from every set in the bank, in
+  the same format as a set paper: pick the subjects and the number of questions (15/30/45/60,
+  split evenly), 4 minutes per question, +2 / −0.5 marking, 90% pass, per-question lock when
+  its timer runs out, then a result screen with score, weaker portions and full review with
+  explanations. Bengali-first and bilingual throughout. Self-contained and offline — open the
+  file directly or serve it from GitHub Pages.
 - `tools/revision_template.html` — the UI source for `revision.html`.
 - `tools/build_revision.py` — rebuilds `revision.html` from `sets/`. Run it after adding a set:
   `python3 tools/build_revision.py`. Never hand-edit `revision.html`.

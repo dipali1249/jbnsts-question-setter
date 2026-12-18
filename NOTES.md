@@ -18,8 +18,11 @@ picks up correctly.
     was leaky). Rule now: lowercase English stem, whitespace collapsed. Result: 1395 questions,
     1392 unique, 3 used twice, `last_set` = 31.
   - The old history file is kept at `archive/question_history_pre-reset_2026-12-12.json`.
-  - Added `revision.html` + `tools/` (template and build script) — a single page over all
-    1395 questions with filters, search, practice/list modes and known/needs-work tracking.
+  - Added `revision.html` + `tools/` (template and build script) — first as a browse/filter
+    page; on the user's instruction ("revision will be similar to test") rebuilt as a **timed
+    revision test** over the whole bank: choose subjects and question count, 4 min per
+    question, +2/−0.5, 90% pass, result screen with weaker portions and full review. The exam
+    CSS is copied from `template/JBNSTS_Exam_Template.html`, so it looks like a set paper.
   - **Next set to produce = 32.**
 - 2026-12-12 — generated **Set 1** (now **Set 31**) (first set after the reset; 45 bilingual questions: 15 Mathematics,
   15 Physical Science, 15 Life Science; boards CBSE 12, ICSE 9, WBBSE 7, Maharashtra 5, UP 5,
